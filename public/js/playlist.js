@@ -35,7 +35,8 @@
         { num: '24', title: 'Nicopolis',           src: '/assets/playlist/24. Nicopolis.mp3',       post: '/hard-truths/backbone-for-critical-thinkers' },
         { num: '25', title: 'Work Songs',          src: '/assets/playlist/25. Work Songs.mp3',      post: '/hard-truths/office-used-to-hire-everyone' },
         { num: '26', title: 'Class of 2026',       src: '/assets/playlist/26. Class of 2026.mp3',   post: '/hard-truths/class-of-2026' },
-        { num: '27', title: 'Free or Cheap',       src: '/assets/playlist/27. Free or Cheap.mp3',   post: '/hard-truths/defaults-have-shipped' }
+        { num: '27', title: 'Free or Cheap',       src: '/assets/playlist/27. Free or Cheap.mp3',   post: '/hard-truths/defaults-have-shipped' },
+        { num: '28', title: 'Wood for the Winter',       src: '/assets/playlist/28. Wood for the Winter.mp3',   post: '/hard-truths/village-still-does-it-together' }
     ];
 
     var audio       = document.getElementById('pl-audio');
